@@ -1,0 +1,40 @@
+# Build directory
+build/
+
+# User database files
+*.userdb/
+*.userdb.txt
+*.userdb.kct.*
+
+# Log files
+*.log
+*.INFO
+*.WARNING
+*.ERROR
+*.FATAL
+
+# Binary and compiled files
+*.bin
+*.reverse.bin
+
+# Backup files
+*.bak
+*~
+
+# Installation file (machine-specific)
+installation.yaml
+
+# User-specific data file
+user.yaml
+
+# Trash directory
+Trash/
+
+# Sync files
+sync/
+*.synctmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini

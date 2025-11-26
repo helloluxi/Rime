@@ -1,0 +1,29 @@
+patch:
+  "style/color_scheme": custom_dark
+  "style/horizontal": true
+  "style/inline_preedit": true
+  "style/preedit_type": composition
+  
+  "style/layout/margin_x": 12
+  "style/layout/margin_y": 12
+  "style/layout/spacing": 10
+  "style/layout/candidate_spacing": 20
+  "style/layout/hilite_spacing": 6
+  "style/layout/hilite_padding": 10
+  "style/layout/round_corner": 6
+  "style/layout/border_width": 1
+  
+  "preset_color_schemes/custom_dark/name": "Quantum Space"
+  "preset_color_schemes/custom_dark/author": "Custom"
+  "preset_color_schemes/custom_dark/back_color": 0x441111
+  "preset_color_schemes/custom_dark/border_color": 0xcc3300
+  "preset_color_schemes/custom_dark/text_color": 0xe8e8e8
+  "preset_color_schemes/custom_dark/hilited_candidate_back_color": 0xcc3300
+  "preset_color_schemes/custom_dark/hilited_candidate_text_color": 0xffffff
+  "preset_color_schemes/custom_dark/candidate_text_color": 0xb0b0b0
+  "preset_color_schemes/custom_dark/comment_text_color": 0x808080
+  "preset_color_schemes/custom_dark/hilited_comment_text_color": 0xffaa66
+  "preset_color_schemes/custom_dark/label_color": 0xff8833
+  "preset_color_schemes/custom_dark/hilited_label_color": 0xffffff
+  "preset_color_schemes/custom_dark/hilited_text_color": 0xff8833
+  "preset_color_schemes/custom_dark/hilited_back_color": 0x221111

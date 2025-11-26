@@ -1,0 +1,15 @@
+patch:
+  # 简体中文模式
+  switches:
+    - name: simplification
+      reset: 1
+      states: ["漢字", "汉字"]
+    - name: ascii_punct
+      reset: 1  # 默认使用英文标点
+      states: ["。，", ".,"]
+  
+  # 每页候选词数量
+  "menu/page_size": 9
+  
+  # 移除所有模式切换快捷键
+  key_binder/bindings: []
